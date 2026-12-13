@@ -5,3 +5,4 @@ while num:
     if num % 16 == 0: cnt_0 += 1
     num //= 16
 print(cnt_0)
+#15

@@ -4,3 +4,4 @@ while num:
     if num % 25 == 0: cnt_0 += 1
     num //= 25
 print(cnt_0)
+#10

@@ -4,3 +4,4 @@ while num:
     if num % 3 == 0: cnt_0 += 1
     num //= 3
 print(cnt_0)
+#1021
