@@ -24,7 +24,7 @@
 print('x y z w')
 for x in range(2):
     for y in (0, 1):
-        for z in:
+        for z in 0, 1:
             for w in 0, 1:
                 F = (x or y) and (not (y == z)) and (not w)
                 # Когда F по таблице истинно
@@ -37,3 +37,6 @@ for x in range(2):
 
                 # Когда F по таблице то истинно, то ложно
                 print(x, y, z, w)
+######################################################################
+
+args - 
